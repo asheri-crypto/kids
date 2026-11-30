@@ -26,3 +26,13 @@ New decisions go at the bottom, and each one is dated. Decisions are not deleted
 **Why:** Scored 32/35 against seven filters, versus 27 for classroom level-checks (crowded by RTI, TaRL Africa and onebillion) and 26 for deaf early sign language (thin revenue, must be Deaf-led). The approach has RCT evidence behind it (Botswana), no consumer giant is in the space, and it addresses child learning and youth jobs together.
 **Supersedes:** Recommendations in research 01 and 02 (Play-to-Assess and the AI reading buddy are no longer the lead).
 **See:** [research/03-choosing-the-path.md](../research/03-choosing-the-path.md)
+
+### D-006 · 2026-11-30 · PIVOT: a cross-platform app for children who have devices
+**Decision (founder):** Build an app for children who already have tablets, phones or laptops, covering all ages (toddlers to teens). It must be clean, high quality and run well on all three device types. The ambition is to become valuable enough to be acquired by the kids' tech giants.
+**Supersedes:** D-003 (equity-first Access Ladder) and D-005 (Learning Calls). Research 02 and 03 stay in the repo as history.
+**Still in force:** D-001 (no addictive design), D-002 (four age groups), D-004 (GitHub).
+
+### D-007 · 2026-11-30 · PROPOSED: a creative studio that grows with the child (awaiting founder confirmation)
+**Proposal:** An AI-assisted creation app where kids aged 2–17 make stories, worlds, games, music and films. One family account with four age modes (Play 2–5, Make 6–9, Build 10–12, Create 13–17). The AI is a helper, never a companion. Launch with Make (6–9) as the beachhead.
+**Why:** It fills two gaps: nobody grows with the child from 2 to 17, and no giant owns AI creation for kids (only seed-stage startups so far). It is attractive to acquirers because of the creation library, family retention and a safe kids' AI pipeline. The AI tutor (giants) and the AI companion (regulation) were rejected.
+**See:** [research/04-app-research-redo.md](../research/04-app-research-redo.md)
