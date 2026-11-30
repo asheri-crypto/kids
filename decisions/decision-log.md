@@ -36,3 +36,14 @@ New decisions go at the bottom, and each one is dated. Decisions are not deleted
 **Proposal:** An AI-assisted creation app where kids aged 2–17 make stories, worlds, games, music and films. One family account with four age modes (Play 2–5, Make 6–9, Build 10–12, Create 13–17). The AI is a helper, never a companion. Launch with Make (6–9) as the beachhead.
 **Why:** It fills two gaps: nobody grows with the child from 2 to 17, and no giant owns AI creation for kids (only seed-stage startups so far). It is attractive to acquirers because of the creation library, family retention and a safe kids' AI pipeline. The AI tutor (giants) and the AI companion (regulation) were rejected.
 **See:** [research/04-app-research-redo.md](../research/04-app-research-redo.md)
+
+### D-007 · 2026-11-30 · CONFIRMED by founder
+The creative studio that grows with the child (ages 2–17) is the concept. **Make mode (6–9) is the launch beachhead.** Modes unlock "slowly, step by step": no words and no chat for toddlers, with text, AI freedom and sharing added as the child grows.
+
+### D-008 · 2026-11-30 · Gate process: no rushing
+**Decision:** Work moves through gates: 0 Refine → 1 Listen (interviews) → 2 Paper/click prototype tests with kids → 3 Product design → 4 MVP build → 5 Closed beta → 6 Launch. A gate is passed only when its exit criteria are met.
+**Why:** The founder's rule is that rushed decisions are bad decisions.
+
+### D-009 · 2026-11-30 · Compliance by design
+**Decision:** Privacy by design, parent-controlled accounts, no dark patterns, the AI as a helper and never a companion, and a moderation and reporting pipeline for uploads. Before launch: a children's privacy lawyer, a COPPA safe-harbor certification, and a safeguarding policy.
+**See:** [research/05-concept-refinement.md](../research/05-concept-refinement.md) section 7
