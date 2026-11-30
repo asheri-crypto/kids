@@ -47,3 +47,18 @@ The creative studio that grows with the child (ages 2–17) is the concept. **Ma
 ### D-009 · 2026-11-30 · Compliance by design
 **Decision:** Privacy by design, parent-controlled accounts, no dark patterns, the AI as a helper and never a companion, and a moderation and reporting pipeline for uploads. Before launch: a children's privacy lawyer, a COPPA safe-harbor certification, and a safeguarding policy.
 **See:** [research/05-concept-refinement.md](../research/05-concept-refinement.md) section 7
+
+### D-010 · 2026-11-30 · Rwanda first
+**Decision:** Test and launch in Rwanda first (family and community, then 1–2 schools, then Rwanda, then East Africa, then global). The app supports Kinyarwanda + English. We follow Rwanda's Law 058/2021: parental consent for children under 16, NCSA registration before collecting child data, data stored in Rwanda.
+**Age order:** Make (6–9), then Build (10–12), then Play (2–5), then Create (13–17).
+
+### D-011 · 2026-11-30 · The problem we solve, and the claims we never make
+**Decision:** Core problem: children consume more and more content made by others and get few chances to practise making their own ideas. Rwanda's CBC requires creativity and innovation, but schools lack tools for it. We measure idea fluency, elaboration, creative confidence and storytelling.
+**Never claim:** "bigger brain capacity", "makes kids smarter" or anything else unmeasured (FTC v. Lumosity, $2M, 2016).
+
+### D-012 · 2026-11-30 · Growth without addiction
+**Decision:** Virality comes from kid creations shared **by parents** (WhatsApp first in Rwanda), a "Made by Kids" YouTube channel (following made-for-kids rules), a later creator programme, schools and competitions. Healthy return habits: Daily Spark, weekly challenges and a growth portfolio. Never: streaks, push notifications to kids, leaderboards for young kids, or loot boxes.
+
+### D-013 · 2026-11-30 · Timeline to the Term 2 pitch
+**Decision:** Finish Gate 0 by 6 Dec. No project work during RCA exams (7–13 Dec). Build the prototype 14–20 Dec. Test with family and community kids in the holidays. School pilot and pitch in Term 2 (Jan–Apr 2027). We pitch a **tested prototype with real evidence**, not a finished app.
+**See:** [plan/roadmap-dec2026-apr2027.md](../plan/roadmap-dec2026-apr2027.md)
