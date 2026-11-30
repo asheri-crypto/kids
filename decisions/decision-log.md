@@ -20,3 +20,9 @@ New decisions go at the bottom, and each one is dated. Decisions are not deleted
 
 ### D-004 · 2026-11-30 · All research is versioned on GitHub
 **Decision:** Every research step and project milestone is committed and pushed to https://github.com/asheri-crypto/kids so the work is still findable years from now.
+
+### D-005 · 2026-11-30 · PROPOSED: Path C, "Learning Calls" (awaiting founder confirmation)
+**Proposal:** Focus on one problem. Children in homes with a basic phone and no internet get no learning support. Solution: weekly learning calls from trained Teen Learning Champions, plus automated voice/SMS practice. Numeracy first.
+**Why:** Scored 32/35 against seven filters, versus 27 for classroom level-checks (crowded by RTI, TaRL Africa and onebillion) and 26 for deaf early sign language (thin revenue, must be Deaf-led). The approach has RCT evidence behind it (Botswana), no consumer giant is in the space, and it addresses child learning and youth jobs together.
+**Supersedes:** Recommendations in research 01 and 02 (Play-to-Assess and the AI reading buddy are no longer the lead).
+**See:** [research/03-choosing-the-path.md](../research/03-choosing-the-path.md)
