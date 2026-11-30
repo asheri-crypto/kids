@@ -6,7 +6,9 @@ Tick items as they are done, and commit after each update.
 ## Week 1 · 30 Nov – 6 Dec · Finish Gate 0
 - [ ] Founder reviews and approves research 05 (concept refinement)
 - [ ] Founder reviews and approves research 06 (problem, Rwanda, growth)
-- [ ] Final problem statement
+- [ ] Final problem statement (draft v1 is in research 07, awaiting founder approval)
+- [ ] Boundaries approved (research 07 section 2)
+- [ ] Context fact sheet with real numbers from the NISR census and LARS 2025 (research 08)
 - [ ] Test kit: parent consent form (Kinyarwanda + English)
 - [ ] Test kit: parent interview guide
 - [ ] Test kit: kid session plan + creativity measures (circle task, details count, smiley questions)

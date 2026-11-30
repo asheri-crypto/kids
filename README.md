@@ -25,7 +25,8 @@ Beachhead: **Make mode (ages 6–9)**, launched **in Rwanda first** (Kinyarwanda
 | 03 | [Choosing the path](research/03-choosing-the-path.md) | *(history, superseded by D-006)* Learning Calls for basic phones |
 | 04 | [App research redo](research/04-app-research-redo.md) | What giants buy, 2026 market and parents, age gaps, rules, 6 concepts compared |
 | 05 | [Concept refinement](research/05-concept-refinement.md) | Evidence ledger, users, age ladder, Make-mode loop, AI rules, legal map, gate plan |
-| 06 | [Problem, Rwanda & growth](research/06-problem-rwanda-growth.md) | ⭐ Current: the real problem (creativity) with evidence, Rwanda law and calendar, launch order, virality and competitions, plan to the Term 2 pitch |
+| 06 | [Problem, Rwanda & growth](research/06-problem-rwanda-growth.md) | The creativity problem with evidence, Rwanda law and calendar, launch order, virality and competitions, plan to the Term 2 pitch |
+| 07 | [Problem statement & solutions](research/07-problem-statement-and-solutions.md) | ⭐ Current: boundaries (in/out), problem statement v1, root causes, solution options, "Paper → Alive" MVP, public data sources |
 
 ### 🗓️ Plan (`plan/`)
 - [Roadmap Dec 2026 → Term 2 2027](plan/roadmap-dec2026-apr2027.md): checklist, week by week
